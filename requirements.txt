@@ -5,3 +5,12 @@ Emoji
 Type option
 Colors
 Vibrant
+
+Dark mode
+Video Calls
+
+Payment Options
+Send Money
+receive Money
+
+
